@@ -1,0 +1,4 @@
+meter_id,read_datetime,register_no,uom,reading,source_system,bill_sequence,sub_group
+800999353,2026-04-15 08:15:00,1,KWH,1542.2,Handheld Reader App->Meter Operations Backend,003101,424-3-015A
+800999353,2026-04-15 08:15:00,2,KVARH,190,Handheld Reader App->Meter Operations Backend,003101,424-3-015A
+800999367,2026-04-15 08:18:00,1,KWH,1980.4,Handheld Reader App->Meter Operations Backend,003101,424-3-015A

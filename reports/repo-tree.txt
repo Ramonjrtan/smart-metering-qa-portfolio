@@ -1,0 +1,22 @@
+smart-metering-qa-portfolio-public-safe/
+    README.md
+    test-scenarios/
+        billing-tests.xlsx
+        communication-tests.xlsx
+        device-level-tests.xlsx
+        execution-report.xlsx
+        integration-tests.xlsx
+    test-data/
+        BILLING_EXPORT_003101.txt
+        BILLING_REQUEST_003101_20260415_090500.txt
+        MASTER_METER_20260415_090000.txt
+        sample_energy_reads.csv
+        sample_tamper_events.csv
+    diagrams/
+        architecture.png
+        data-flow.png
+    api-tests/
+        postman_collection.json
+    reports/
+        repo-review.md
+        repo-tree.txt

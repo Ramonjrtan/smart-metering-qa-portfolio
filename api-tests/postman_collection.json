@@ -1,0 +1,87 @@
+{
+  "info": {
+    "name": "Smart Metering Backend Validation - Sample Collection",
+    "_postman_id": "f0bb25f8-2d1a-44bc-9eef-ami-demo-0001",
+    "description": "Sample API checks for a modernized smart metering stack inspired by Central Collection Platform / Meter Operations Backend style flows.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Ingest meter read",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/meter-reads",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "meter-reads"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"meterId\": \"800999353\",\n  \"readDateTime\": \"2026-04-15T08:15:00Z\",\n  \"registerNo\": 1,\n  \"uom\": \"KWH\",\n  \"reading\": \"1542.2\",\n  \"billSequence\": \"003101\",\n  \"subGroup\": \"424-3-015A\",\n  \"source\": \"Handheld Reader App\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Get communication log",
+      "request": {
+        "method": "GET",
+        "url": {
+          "raw": "{{baseUrl}}/communication-logs?meterId=800999353",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "communication-logs"
+          ],
+          "query": [
+            {
+              "key": "meterId",
+              "value": "800999353"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Generate billing export",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "{{baseUrl}}/billing-exports",
+          "host": [
+            "{{baseUrl}}"
+          ],
+          "path": [
+            "billing-exports"
+          ]
+        },
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"billSequence\": \"003101\",\n  \"exportDate\": \"2026-04-15\",\n  \"format\": \"MRI\"\n}"
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://example-utility.local/api"
+    }
+  ]
+}
