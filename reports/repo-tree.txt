@@ -1,4 +1,4 @@
-smart-metering-qa-portfolio-public-safe/
+smart-metering-qa-portfolio-public
     README.md
     test-scenarios/
         billing-tests.xlsx
