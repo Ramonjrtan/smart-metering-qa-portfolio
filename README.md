@@ -1,6 +1,6 @@
 # Smart Metering QA Portfolio
 
-A practical QA portfolio for public sharing, focused on smart metering workflows across a device tool, centralized collection platform, backend operations system, handheld reader app, billing interface, SQL database, MQ, and SFTP.
+A practical QA portfolio focused on smart metering workflows across a device tool, centralized collection platform, backend operations system, handheld reader app, billing interface, SQL database, MQ, and SFTP.
 
 This repo is structured around realistic smart metering workflows:
 
